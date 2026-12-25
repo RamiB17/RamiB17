@@ -1,6 +1,6 @@
 ![Rami Badran, Computer Science Co-op at the University of Ottawa](ottawa.svg)
 
-## 👋 Hi, I'm Rami
+## Hi, I'm Rami
 
 I'm a second-year Computer Science co-op student at the University of Ottawa. I build web and Android apps around problems I run into as a student, like keeping track of spending and finding people to study with.
 
