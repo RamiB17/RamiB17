@@ -2,13 +2,19 @@
 
 ## Hi, I'm Rami
 
-I'm a second-year Computer Science co-op student at the University of Ottawa. I build web and Android apps around problems I run into as a student, like keeping track of spending and finding people to study with.
+I'm a second-year Computer Science co-op student at the University of Ottawa. I enjoy building web and Android applications that solve problems I come across in my everyday life, from managing my spending and finding study partners to organizing sponsorships for a student club.
 
-I speak English, French and Arabic. I'm looking for my first software development co-op.
+I speak English, French and Arabic. I'm currently looking for my first software development co-op.
 
-[**Connect on LinkedIn ↗**](https://www.linkedin.com/in/rami-badran-/) · [**Try WiseReceipt ↗**](https://wise-receipt-livid.vercel.app/)
+[**Connect on LinkedIn ↗**](https://www.linkedin.com/in/rami-badran-/) · [**Try SponsorFlow ↗**](https://sponsorflow-sigma.vercel.app/) · [**Try WiseReceipt ↗**](https://wise-receipt-livid.vercel.app/)
 
 ## 💻 Featured projects
+
+### [SponsorFlow](https://github.com/RamiB17/SponsorFlow) · [Live demo](https://sponsorflow-sigma.vercel.app/)
+
+I built SponsorFlow while preparing for my role as Director of Sponsorships at the uOttawa MedTech Society. I wanted a simple way to keep track of sponsors, follow-up dates and how close we are to reaching our funding goals.
+
+**Python · FastAPI · SQLite · JavaScript · HTML · CSS · Vercel**
 
 ### [WiseReceipt](https://github.com/RamiB17/WiseReceipt) · [Live demo](https://wise-receipt-livid.vercel.app/)
 
@@ -30,7 +36,7 @@ I worked with four classmates on an Android app for organizing coursework and fi
 
 **Web and Android**
 
-![HTML](https://img.shields.io/badge/HTML-15485b?style=for-the-badge) ![CSS](https://img.shields.io/badge/CSS-106650?style=for-the-badge) ![Tesseract.js](https://img.shields.io/badge/Tesseract.js-363e70?style=for-the-badge) ![Vite](https://img.shields.io/badge/Vite-624391?style=for-the-badge) ![Android](https://img.shields.io/badge/Android-864728?style=for-the-badge) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-15485b?style=for-the-badge)
+![HTML](https://img.shields.io/badge/HTML-15485b?style=for-the-badge) ![CSS](https://img.shields.io/badge/CSS-106650?style=for-the-badge) ![Tesseract.js](https://img.shields.io/badge/Tesseract.js-363e70?style=for-the-badge) ![Vite](https://img.shields.io/badge/Vite-624391?style=for-the-badge) ![Android](https://img.shields.io/badge/Android-864728?style=for-the-badge) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-15485b?style=for-the-badge) ![FastAPI](https://img.shields.io/badge/FastAPI-106650?style=for-the-badge) ![SQLite](https://img.shields.io/badge/SQLite-624391?style=for-the-badge)
 
 **Databases and tools**
 
